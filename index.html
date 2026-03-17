@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+<meta charset="UTF-8">
+<title>Student Result Calculator</title>
+
+<link rel="stylesheet" href="style.css">
+
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.6.0/dist/confetti.browser.min.js"></script>
+
+</head>
+
+<body>
+
+<button class="theme-toggle" onclick="toggleTheme()">🌙</button>
+
+<h1 class="title">🎓 Student Result Calculator</h1>
+
+
+<div class="student-box">
+
+<h3>Student Details</h3>
+
+<input type="text" id="studentName" placeholder="Student Name">
+<input type="text" id="rollNo" placeholder="Roll Number">
+<input type="text" id="dept" placeholder="Department">
+<input type="text" id="semester" placeholder="Semester">
+
+</div>
+
+
+<div class="container">
+
+<div class="glass-card">
+
+<h2>Theory Subjects</h2>
+
+<div class="subject">
+<label>ML</label>
+<input type="number" id="sub1">
+<div class="bar"><div id="bar1"></div></div>
+</div>
+
+<div class="subject">
+<label>DBMS</label>
+<input type="number" id="sub2">
+<div class="bar"><div id="bar2"></div></div>
+</div>
+
+<div class="subject">
+<label>DLCO</label>
+<input type="number" id="sub3">
+<div class="bar"><div id="bar3"></div></div>
+</div>
+
+<div class="subject">
+<label>P&S</label>
+<input type="number" id="sub4">
+<div class="bar"><div id="bar4"></div></div>
+</div>
+
+<div class="subject">
+<label>DTI</label>
+<input type="number" id="sub5">
+<div class="bar"><div id="bar5"></div></div>
+</div>
+
+<div class="subject">
+<label>OT</label>
+<input type="number" id="sub6">
+<div class="bar"><div id="bar6"></div></div>
+</div>
+
+
+<h2>Lab Subjects</h2>
+
+<div class="subject">
+<label>ML Lab</label>
+<input type="number" id="lab1">
+<div class="bar"><div id="bar7"></div></div>
+</div>
+
+<div class="subject">
+<label>DBMS Lab</label>
+<input type="number" id="lab2">
+<div class="bar"><div id="bar8"></div></div>
+</div>
+
+<div class="subject">
+<label>FSD Lab</label>
+<input type="number" id="lab3">
+<div class="bar"><div id="bar9"></div></div>
+</div>
+
+<div class="buttons">
+<button onclick="calculateResult()">Calculate</button>
+<button onclick="resetMarks()">Reset</button>
+</div>
+
+</div>
+
+
+<div class="result-card" id="resultCard">
+
+<h2>Result Summary</h2>
+
+<p>Total Marks: <span id="total">0</span></p>
+<p>Percentage: <span id="percentage">0%</span></p>
+<p>Grade: <span id="grade">-</span></p>
+<p>Status: <span id="status">-</span></p>
+
+<button onclick="downloadPDF()">Download Result</button>
+
+</div>
+
+</div>
+
+
+<div class="message-box" id="messageBox"></div>
+
+
+<div class="stats">
+
+<h3>Performance Statistics</h3>
+
+<p>Highest Score: <span id="highest"></span></p>
+<p>Lowest Score: <span id="lowest"></span></p>
+<p>Average Score: <span id="average"></span></p>
+
+</div>
+
+
+<div class="table-box">
+
+<h3>Subject Results</h3>
+
+<table>
+
+<thead>
+<tr>
+<th>Subject</th>
+<th>Marks</th>
+<th>Status</th>
+</tr>
+</thead>
+
+<tbody id="resultTable"></tbody>
+
+</table>
+
+</div>
+
+
+<div class="chart-box">
+
+<h3>Performance Chart</h3>
+
+<canvas id="marksChart"></canvas>
+
+</div>
+
+
+<div class="grade-guide">
+
+<h3>Grade Explanation</h3>
+
+<p>A+ : Outstanding</p>
+<p>A : Excellent</p>
+<p>B : Very Good</p>
+<p>C : Good</p>
+<p>D : Average</p>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
